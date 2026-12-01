@@ -13,7 +13,7 @@ Our primary objective is to investigate a research question using appropriate st
 
 **Research Question:**
 
-> [To be determined by the group]
+> Is cerebrospinal fluid amyloid-beta 42 (Aβ42) level associated with the odds of being classified as cognitively impaired rather than as a control, after adjusting for tau levels and sex, and does this association differ between APOE-ε4 carriers and non-carriers?
 
 **Primary Goal:**  
 [Inference / Prediction — To be determined]
